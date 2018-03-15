@@ -1,3 +1,7 @@
+### 15-3-2018
+#### Version 2.5.1
+* Fixed the create/join server style ([Issue #1](https://github.com/MythikAngel/miku-discord-theme/issues/1))
+
 ### 13-3-2018
 #### Version 2.5.0
 (This update is focused on fixing features that broke over time due Discord updates)
