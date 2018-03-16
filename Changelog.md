@@ -1,4 +1,6 @@
 ### 16-3-2018
+#### Version 2.5.4
+* Made the call overlay transparant ([Issue #6](https://github.com/MythikAngel/miku-discord-theme/issues/6))
 #### Version 2.5.3
 * Fixed Delete message dialogue reset by Discord update ([Issue #2](https://github.com/MythikAngel/miku-discord-theme/issues/2))
 * Fixed User summary popout reset by Discord update ([Issue #3](https://github.com/MythikAngel/miku-discord-theme/issues/3))
