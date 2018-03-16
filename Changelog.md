@@ -1,4 +1,9 @@
 ### 15-3-2018
+#### Version 2.5.2
+* Fixed the new server created popup hardly readable bug ([Issue #5](https://github.com/MythikAngel/miku-discord-theme/issues/5))
+
+
+### 15-3-2018
 #### Version 2.5.1
 * Fixed the create/join server style ([Issue #1](https://github.com/MythikAngel/miku-discord-theme/issues/1))
 
