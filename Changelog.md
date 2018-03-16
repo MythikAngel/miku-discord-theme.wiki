@@ -1,6 +1,9 @@
 ### 16-3-2018
 #### Version 2.5.2
 * Fixed the new server created popup hardly readable bug ([Issue #5](https://github.com/MythikAngel/miku-discord-theme/issues/5))
+#### Version 2.5.3
+* Fixed Delete message dialogue reset by Discord update ([Issue #2](https://github.com/MythikAngel/miku-discord-theme/issues/2))
+* Fixed User summary popout reset by Discord update ([Issue #3](https://github.com/MythikAngel/miku-discord-theme/issues/3))
 
 
 ### 15-3-2018
