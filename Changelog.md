@@ -1,3 +1,7 @@
+### 17-3-2018
+#### Version 2.5.5
+* Added feature for users to change colors to their own liking (issue #4)
+
 ### 16-3-2018
 #### Version 2.5.4
 * Made the call overlay transparant ([Issue #6](https://github.com/MythikAngel/miku-discord-theme/issues/6))
