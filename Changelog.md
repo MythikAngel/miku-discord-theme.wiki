@@ -1,6 +1,6 @@
 ### 17-3-2018
 #### Version 2.5.5
-* Added feature for users to change colors to their own liking [Issue #4](https://github.com/MythikAngel/miku-discord-theme/issues/4))
+* Added feature for users to change colors to their own liking ([Issue #4](https://github.com/MythikAngel/miku-discord-theme/issues/4))
 
 ### 16-3-2018
 #### Version 2.5.4
