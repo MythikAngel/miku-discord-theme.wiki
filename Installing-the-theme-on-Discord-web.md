@@ -7,7 +7,22 @@ If you wish to use the theme on in your web browser, please follow the follow st
 ![](https://i.imgur.com/0yagtNF.png)
 
 4. Paste the following code in the editor
-`@import url("https://mythikangel.github.io/miku-discord-theme/miku.css");`
+```css
+/* Importing CSS */
+@import url("https://mythikangel.github.io/miku-discord-theme/miku.css");
+
+/*
+--|Customizeable colors|--
+Change these values to customize the colors of the theme.
+More information and instructions can be found on the Wiki:
+https://github.com/MythikAngel/miku-discord-theme/wiki/customizing-colors
+*/
+
+:root {
+	--main-color: #E20B6C;
+	--hover-color: #C60962;
+}
+```
 
 ![](https://i.imgur.com/KylLpsh.png)
 
