@@ -1,4 +1,8 @@
 ### 17-3-2018
+#### Version 2.5.6
+* Fixed User avatars in server online list are round again ([Issue #8](https://github.com/MythikAngel/miku-discord-theme/issues/8))
+
+### 17-3-2018
 #### Version 2.5.5
 * Added feature for users to change colors to their own liking ([Issue #4](https://github.com/MythikAngel/miku-discord-theme/issues/4))
 
