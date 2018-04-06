@@ -1,3 +1,5 @@
+(Please note, wallpaper changes aren't listed)
+
 ### 6-4-2018
 #### Version 2.5.7
 * Fixed Server userlist section broken ([Issue #9](https://github.com/MythikAngel/miku-discord-theme/issues/9))
