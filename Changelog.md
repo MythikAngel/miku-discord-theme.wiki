@@ -1,3 +1,7 @@
+### 6-4-2018
+#### Version 2.5.7
+* Fixed Server userlist section broken ([Issue #9](https://github.com/MythikAngel/miku-discord-theme/issues/9))
+
 ### 3-4-2018
 #### Version 2.5.6
 * Fixed User avatars in server online list are round again ([Issue #8](https://github.com/MythikAngel/miku-discord-theme/issues/8))
