@@ -1,6 +1,11 @@
 (Please note, wallpaper changes aren't listed)
 
+Updated DM and server icon background color
+
 ### 7-6-2018
+#### Version 2.5.9
+* Updated DM icon background color
+* Updated server icon background color
 #### Version 2.5.8
 * Fixed the now typing... bar not being transparent anymore
 
