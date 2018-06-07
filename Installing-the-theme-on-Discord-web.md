@@ -1,6 +1,6 @@
 If you wish to use the theme on in your web browser, please follow the follow steps.
 
-1. Install either [Stylush](https://add0n.com/stylus.html) or Stylish
+1. Install either [Stylus](https://add0n.com/stylus.html) or Stylish
 2. Login to [Discord Web](https://discordapp.com/channels/@me)
 3. Click on the Stylush/ish icon in your browser toolbar and click "Write style for..."
 
