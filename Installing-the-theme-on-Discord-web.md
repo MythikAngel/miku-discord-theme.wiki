@@ -26,6 +26,8 @@ https://github.com/MythikAngel/miku-discord-theme/wiki/customizing-colors
 
 ![](https://i.imgur.com/KylLpsh.png)
 
-5. Click "Save"
+5. (Optional) Customize colors (see the [Customizing colors guide](https://github.com/MythikAngel/miku-discord-theme/wiki/Customizing-colors)) for more info
+
+6. Click "Save"
 
 The theme should now be installed and will be automatically updated
