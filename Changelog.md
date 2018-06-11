@@ -1,6 +1,8 @@
 (Please note, wallpaper changes aren't listed)
 
-Updated DM and server icon background color
+### 11-6-2018
+#### Version 2.5.10
+*Updated old CSS selectors
 
 ### 7-6-2018
 #### Version 2.5.9
