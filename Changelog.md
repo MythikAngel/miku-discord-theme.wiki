@@ -2,7 +2,7 @@
 
 ### 18-6-2018
 #### Version 2.5.11
-* Styled the user-popout for users playing a game
+* Restyled the user-popout for users playing a game
 * Removed obsolete anime-girl emote icon code
 * Made the background color for the join/create server dialogue a bit darker (so the text is easier to read)
 * Fixed the arrow next to "Invite to server" not showing on the user context-menu
