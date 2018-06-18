@@ -11,7 +11,7 @@
 * Made the background color for the join/create server dialogue a bit darker (so the text is easier to read)
 * Fixed the arrow next to "Invite to server" not showing on the user context-menu
 * Styled the Quickswitcher
-* Added a heads-up alerting people who try to install the theme directly from the main file
+* Added a heads-up in the CSS alerting people who try to install the theme directly from the main file
 
 ### 11-6-2018
 #### Version 2.5.10
