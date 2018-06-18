@@ -1,6 +1,10 @@
 (Please note, wallpaper changes aren't listed)
 
 ### 18-6-2018
+#### Version 2.5.12
+* Restyled user profile overview
+* Styled new server invite people box 
+
 #### Version 2.5.11
 * Restyled the user-popout for users playing a game
 * Removed obsolete anime-girl emote icon code
