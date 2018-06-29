@@ -1,4 +1,11 @@
-(Please note, wallpaper changes aren't listed)
+(Please note, main wallpaper changes aren't listed)
+
+### 29-6-2018
+#### Version 2.6.1
+* Made the direct call background transparent again (Discord update broke it)
+* Made the now talking avatar outline on a direct call square to fit the square avatars
+* Updated styling to better support the "Old titlebar" plugin on the games tab
+* New higher resolution settings wallpaper
 
 ### 22-6-2018
 #### Version 2.6.0
