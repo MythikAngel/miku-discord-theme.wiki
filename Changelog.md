@@ -1,5 +1,9 @@
 (Please note, main wallpaper changes aren't listed)
 
+### 06-08-2018
+#### Version 2.6.2
+* Temporary fix until discord-diff is updated
+
 ### 29-6-2018
 #### Version 2.6.1
 * Made the direct call background transparent again (Discord update broke it)
