@@ -1,5 +1,9 @@
 (Please note, main wallpaper changes aren't listed)
 
+### 07-08-2018
+#### Version 2.6.3
+* Fixed sidebar
+
 ### 06-08-2018
 #### Version 2.6.2
 * Temporary fix until discord-diff is updated
