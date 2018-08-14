@@ -1,5 +1,10 @@
 (Please note, main wallpaper changes aren't listed)
 
+### 14-08-2018
+#### Version 2.6.4
+* Fixed the separator in server menu not changing when a custom color has been set
+* Added a Miku friend list icon
+
 ### 07-08-2018
 #### Version 2.6.3
 * Fixed sidebar
