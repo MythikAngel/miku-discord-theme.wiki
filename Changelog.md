@@ -1,6 +1,8 @@
 (Please note, main wallpaper changes aren't listed)
 
 ### 14-08-2018
+#### Version 2.6.5
+* Fixed status box (Discord broke it again...)
 #### Version 2.6.4
 * Fixed the separator in server menu not changing when a custom color has been set
 * Added a Miku friend list icon
