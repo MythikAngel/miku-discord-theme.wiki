@@ -1,5 +1,14 @@
 (Please note, main wallpaper changes aren't listed)
 
+### 30-08-2018
+#### Version 2.6.6
+* Blocked messages now have a transparent background
+* The quick message box in the user-popout is now transparent too
+* The date divider between messages is now fancy transparent as well
+* Fixed several elements Discord updates broke
+  * Unread messages indicators for servers and channels
+  * Scrollbar
+
 ### 14-08-2018
 #### Version 2.6.5
 * Fixed status box (Discord broke it again...)
