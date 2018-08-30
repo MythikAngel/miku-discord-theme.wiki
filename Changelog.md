@@ -1,6 +1,8 @@
 (Please note, main wallpaper changes aren't listed)
 
 ### 30-08-2018
+#### Version 2.6.7
+* Rolled back to the default date divider, as it broke the "NEW MESSAGES" divider
 #### Version 2.6.6
 * Blocked messages now have a transparent background
 * The quick message box in the user-popout is now transparent too
