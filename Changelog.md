@@ -1,5 +1,11 @@
 (Please note, main wallpaper changes aren't listed)
 
+### 31-08-2018
+#### Version 2.6.8
+* Made the border-radius of avatars customizable in the client theme
+* Removed some old code that wasn't doing anything at all
+* Made the background of an avatar when you have an unread message from someone (or are in a call) to be dark gray, due a bug that would show the Miku friend list icon image behind a transparent avatar.
+
 ### 30-08-2018
 #### Version 2.6.7
 * Rolled back to the default date divider, as it broke the "NEW MESSAGES" divider
