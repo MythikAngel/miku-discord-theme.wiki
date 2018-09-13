@@ -1,5 +1,10 @@
 (Please note, main wallpaper changes aren't listed)
 
+### 13-09-2018
+#### Version 2.6.9
+* Fixed the friendlist after Discord broke it
+* Fixed the message edit menu after Discord broke it
+
 ### 31-08-2018
 #### Version 2.6.8
 * Made the border-radius of avatars customizable in the client theme
