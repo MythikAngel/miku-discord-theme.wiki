@@ -1,5 +1,9 @@
 (Please note, main wallpaper changes aren't listed)
 
+### 18-09-2018
+#### Version 2.6.10
+* Styled the Discord game shop
+
 ### 13-09-2018
 #### Version 2.6.9
 * Fixed the friendlist after Discord broke it
