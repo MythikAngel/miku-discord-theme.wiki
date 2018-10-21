@@ -1,9 +1,11 @@
 (Please note, main wallpaper changes aren't listed)
 
 ### 21-09-2018
+#### Version 2.6.12
+* Fixed the settings menu after Discord randomly and needlessy broke it again...
+
 #### Version 2.6.11
 * Styled the game libary
-
 
 ### 18-09-2018
 #### Version 2.6.10
