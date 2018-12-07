@@ -1,5 +1,9 @@
 (Please note, main wallpaper changes aren't listed)
 
+### 07-12-2018
+#### Version 2.6.13
+* Made the message text box less transparent for better readability
+
 ### 21-09-2018
 #### Version 2.6.12
 * Fixed the settings menu after Discord randomly and needlessy broke it again...
