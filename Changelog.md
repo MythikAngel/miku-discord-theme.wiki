@@ -1,3 +1,10 @@
+### Version 3.x
+Since version 3 I don't update the changelog anymore. I have the feeling no one looks at this anyway. Am I wrong? [Please let me know](https://discord.gg/SyTrDzj).
+
+Changes still can be reviewed in the [commit log](https://github.com/MythikAngel/miku-discord-theme/commits/master).
+
+***
+
 (Please note, main wallpaper changes aren't listed)
 
 ### 07-12-2018
