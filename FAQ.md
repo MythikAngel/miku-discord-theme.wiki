@@ -1,7 +1,6 @@
-# FAQ
 (Please note that the FAQ is still under construction and will expand over time)
 
-#### I found a bug! How can I report it.
+#### I found a bug! How can I report it?
 First of all, look at the [Trello Board](https://trello.com/b/9EYc2but) if the bug is already in the "To-Do" or "In progress" card. If so, be patient, as it will be fixed. If not, head over to #feedback in the [Discord server](https://discord.gg/SyTrDzj) and report it there. Alternatively, you can also [open an issue](https://github.com/MythikAngel/miku-discord-theme/issues) on this repository.
 
 #### There has been an updated released to the theme, however, I'm not receiving it.
