@@ -1,0 +1,16 @@
+Here you can find an overview of current and past Miku images used in the theme. With source, if known.
+
+In the past, I used an [Imgur album](https://imgur.com/a/5wOsk) for this. However, there are several problems with it. And I think it's important all authors of the images are appropriately credited. So, that's why this page exist. If you happen to know the source of an image without source listed here, feel free to ping me it on the [Discord server](https://discord.gg/SyTrDzj), and I'll add it.
+
+The following list is incomplete, and will be expanded overtime. Until then, you can find the full image history on the [Imgur album](https://imgur.com/a/5wOsk).
+
+(Tip: click an image to view it full-size)
+
+|Picture|Type|Date|Source|
+|-------|----|----|------|
+|[![Image](https://i.imgur.com/2KMzOsPt.jpg)](https://i.imgur.com/2KMzOsP.jpg)|Main BG|2-11-2019|[Pixiv](https://www.pixiv.net/en/artworks/77413792)
+|[![Image](https://i.imgur.com/lc3xdW4t.jpg)](https://i.imgur.com/lc3xdW4.jpg)|Main BG|1-10-2019|[Pixiv](https://www.pixiv.net/en/artworks/59718804)
+|[![Image](https://i.imgur.com/EQ9ex3Nt.png)](https://i.imgur.com/EQ9ex3N.png)|Friendlist icon| N/A | N/A|
+|[![Image](https://i.imgur.com/0V46JBJt.jpg)](https://i.imgur.com/0V46JBJ.jpg)|Main BG | December 2018 |[Pixiv](https://www.pixiv.net/en/artworks/54202688)
+|[![Image](https://i.imgur.com/IvDTF3Gt.jpg)](https://i.imgur.com/IvDTF3G.jpg)|Main BG | December 2018 |[Pixiv](https://www.pixiv.net/en/artworks/47690016)
+|[![Image](https://i.imgur.com/m6PzZq3t.jpg)](https://i.imgur.com/m6PzZq3.jpg)|Main BG | December 2018 |[Pixiv](https://www.pixiv.net/en/artworks/40423772)
