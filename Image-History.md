@@ -8,6 +8,7 @@ The following list is incomplete, and will be expanded overtime. Until then, you
 
 |Picture|Type|Date|Source|
 |-------|----|----|------|
+|[![Image](https://i.imgur.com/TXHPTnit.jpg)](https://i.imgur.com/TXHPTni.jpg)|Main BG|1-12-2019|[Pixiv](https://www.pixiv.net/en/artworks/47690016)
 |[![Image](https://i.imgur.com/2KMzOsPt.jpg)](https://i.imgur.com/2KMzOsP.jpg)|Main BG|2-11-2019|[Pixiv](https://www.pixiv.net/en/artworks/77413792)
 |[![Image](https://i.imgur.com/lc3xdW4t.jpg)](https://i.imgur.com/lc3xdW4.jpg)|Main BG|1-10-2019|[Pixiv](https://www.pixiv.net/en/artworks/59718804)
 |[![Image](https://i.imgur.com/EQ9ex3Nt.png)](https://i.imgur.com/EQ9ex3N.png)|Friendlist icon| N/A | N/A|
