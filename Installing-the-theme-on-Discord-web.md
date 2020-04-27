@@ -24,7 +24,7 @@ https://github.com/MythikAngel/miku-discord-theme/wiki/Customizing-theme
 }
 ```
 
-![](https://i.imgur.com/KylLpsh.png)
+![Screenshot](https://i.imgur.com/0dpipW9.png)
 
 5. (Optional) Customize colors (see the [Customizing colors guide](https://github.com/MythikAngel/miku-discord-theme/wiki/Customizing-colors)) for more info
 
