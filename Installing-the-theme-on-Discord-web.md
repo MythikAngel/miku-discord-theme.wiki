@@ -2,7 +2,7 @@ If you wish to use the theme on in your web browser, please follow the follow st
 
 1. Install [Stylus](https://add0n.com/stylus.html)
 2. Login to [Discord Web](https://discordapp.com/channels/@me)
-3. Click on the Stylush/ish icon in your browser toolbar and click "Write style for..."
+3. Click on the Stylus icon in your browser toolbar and click "Write style for..."
 
 ![](https://i.imgur.com/0yagtNF.png)
 
@@ -26,7 +26,7 @@ https://github.com/MythikAngel/miku-discord-theme/wiki/Customizing-theme
 
 ![Screenshot](https://i.imgur.com/0dpipW9.png)
 
-5. (Optional) Customize colors (see the [Customizing colors guide](https://github.com/MythikAngel/miku-discord-theme/wiki/Customizing-colors)) for more info
+5. (Optional) Customize the theme (see the [Customizing theme guide](https://github.com/MythikAngel/miku-discord-theme/wiki/Customizing-theme)) for more info
 
 6. Click "Save"
 
