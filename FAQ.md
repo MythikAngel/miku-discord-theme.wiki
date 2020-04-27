@@ -1,7 +1,7 @@
 (Please note that the FAQ is still under construction and will expand over time)
 
 #### I found a bug! How can I report it?
-First of all, look at the [Trello Board](https://trello.com/b/9EYc2but) if the bug is already in the "To-Do" or "In progress" card. If so, be patient, as it will be fixed. If not, head over to #feedback in the [Discord server](https://discord.gg/SyTrDzj) and report it there. Alternatively, you can also [open an issue](https://github.com/MythikAngel/miku-discord-theme/issues) on this repository.
+First of all, look at the [issues](https://github.com/MythikAngel/miku-discord-theme/issues) to see if the bug is already known. If so, be patient, as it will be fixed. If not, either [open an issue](https://github.com/MythikAngel/miku-discord-theme/issues) on this repository. Or head over to #feedback in the [Discord server](https://discord.gg/SyTrDzj) and report it there.
 
 #### There has been an updated released to the theme, however, I'm not receiving it.
 Wait a few hours and restart Discord. If that doesn't work (or you simply don't wanna wait), you can deleted the Discord cache folder and restart Discord. (Folder usually located at `%appdata%\discord\Cache` on Windows)
