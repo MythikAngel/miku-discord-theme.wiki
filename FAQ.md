@@ -8,7 +8,7 @@ Make sure you're following the [installation instructions](https://github.com/My
 First of all, take a look at the [issues](https://github.com/MythikAngel/miku-discord-theme/issues) to see if the bug is already known. If so, please be patient. If not, either [open an issue](https://github.com/MythikAngel/miku-discord-theme/issues) on this repository. Or head over to #feedback in the [Discord server](https://discord.gg/SyTrDzj) and report it there.
 
 #### There has been an updated released to the theme, however, I'm not receiving it.
-Wait a few hours and restart Discord. If that doesn't work (or you simply don't wanna wait), you can deleted the Discord cache folder and restart Discord. (Folder usually located at `%appdata%\discord\Cache` on Windows)
+Wait a few hours and restart Discord. If that doesn't work (or you simply don't wanna wait), you can deleted the Discord cache folder and restart Discord. (Folder usually located at `~/.config/discord/Cache` on Linux, and `%appdata%\discord\Cache` on Windows)
 
 #### I like the background of the theme! Can I have it?
 All of the current and past backgrounds + source are available [here](/MythikAngel/miku-discord-theme/wiki/Image-History).
