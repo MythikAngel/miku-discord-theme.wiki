@@ -8,6 +8,7 @@ The following list is incomplete, and will be expanded overtime. Until then, you
 
 |Picture|Type|Date|Source|
 |-------|----|----|------|
+|[![Image](https://i.imgur.com/kQqqpwft.jpg)](https://i.imgur.com/kQqqpwf.jpg)|Mann BG icon|13-09-2020|[Pixiv](https://www.pixiv.net/en/artworks/80786472)
 |[![Image](https://i.imgur.com/mkGeorht.jpg)](https://i.imgur.com/mkGeorh.jpg)|Friendlist icon|12-06-2020|[Pixiv](https://www.pixiv.net/en/artworks/82270534)
 |[![Image](https://i.imgur.com/BAQKvR4t.jpg)](https://i.imgur.com/BAQKvR4.jpg)|Main BG|12-06-2020|[Pixiv](https://www.pixiv.net/en/artworks/73011680)
 |[![Image](https://i.imgur.com/EUqYkrmt.jpg)](https://i.imgur.com/EUqYkrm.jpg)|Main BG|10-04-2020|[Pixiv](https://www.pixiv.net/en/artworks/80604362)
