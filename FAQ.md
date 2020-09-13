@@ -22,4 +22,9 @@ When I choose a new background for the theme, I make sure it meets the following
 * The image isn't too "busy". You still need to be able to concentrate at whatever you're doing on Discord.
 
 #### Can I change the background of this theme to another image?
-You want to remove Miku out of a project that's dedicated to her? I'm sorry, but the main gimmick of this theme is a dynamically updating background of Hatsune Miku. That's the reason I made it. So I don't support manually changing that.
+Add this to your custom css:
+```css
+:root {
+    --main-bg: url("<direct-img-url-here>");
+}
+```
